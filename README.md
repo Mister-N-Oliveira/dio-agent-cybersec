@@ -175,8 +175,14 @@ dio-agent-cybersec/
 │       ├── learning-experiences.md        Experiências educacionais da DIO
 │       └── security-basic.md              Conceitos base de cibersegurança e Tríade CIA
 ├── skills/
+│   ├── README.md                          Guia de criação de skills
+│   ├── ai-builder-path/                   Skill de trilha AI Builder
+│   ├── explain-concept/                   Skill de explicação de conceitos
+│   ├── portfolio-review/                  Skill de revisão de portfólio
+│   ├── study-plan/                        Skill de plano de estudos
+│   ├── unblock-challenge/                 Skill para desbloqueio de desafios
 │   ├── vulnerability-analysis/            Skill de análise de vulnerabilidades (SKILL.md + README.MD)
-│   └── ...                                Demais skills do DIO Agent
+│   └── web-search/                        Skill de busca na web
 ├── prints/                                Evidências dos testes e análises no Hermes
 └── docs/
     ├── glossary.md                        Glossário de termos
